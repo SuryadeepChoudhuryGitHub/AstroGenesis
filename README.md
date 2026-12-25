@@ -1,6 +1,6 @@
 # AstroGenesis
 
-**AstroGenesis** is a scientifically grounded, real-time physically accurate Space Simulation Engine built in C++17. The engine is designed to simulate celestial bodies, orbital mechanics, stellar evolution, planetary atmospheres, and complex astrophysical phenomena with high physical realism, modular architecture, and GPU acceleration.
+**AstroGenesis** is a scientifically grounded, real-time physically accurate Space Simulation Engine built in C++17. The engine is designed to simulate celestial bodies, orbital mechanics, stellar evolution, planetary atmospheres, and complex astrophysical phenomena with high physical realism, modular architecture, and GPU acceleration. 
 
 ---
 
